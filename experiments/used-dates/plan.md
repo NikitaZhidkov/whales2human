@@ -81,7 +81,7 @@ No person is named and nobody is ranked. A later program that needs the same ans
 
 ## Stopped at the gate, 25 December 2026
 
-**The program cannot tell use from mention well enough, so there is no table and no comparison.** Nothing above this line was changed. `count` and `compare` were never run on the real studies, and the pages in `discoveries/` were not read.
+**The program cannot tell use from mention well enough, so there is no table and no comparison.** Nothing above this line was changed. `count` and `compare` were never run on the real studies, and the reading of the pages in `discoveries/` was not begun. The samples showed me the first lines of a few of them.
 
 | Sample | Rule and reading agree | Needed |
 | --- | ---: | ---: |

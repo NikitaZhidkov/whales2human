@@ -88,3 +88,28 @@ The pages came from open pull requests #45, #115, #301, #2743, #2754, #2755, #27
 - **First screening.** 429 of the 515 candidates were clearly out by title, question and matched sentences, 86 went on ([list](screen.csv)). Of these I read the log row and about the first 2,500 letters of the page (title, verdict, the claim), not every table below. The plan said "the page", so this is less than promised. The second reader gets whole pages.
 - **37 pages are in**, on 32 papers, 49 are out after reading, each with the condition that failed. My marks are in [marks.csv](marks.csv), made before the second reader started. The 20 gate pages are in [gate-pages.txt](gate-pages.txt).
 - I have therefore seen all classes of my own marks. No share was worked out and `tally.py` was not run.
+
+## Stopped at the gate, 25 December 2026
+
+**Two readings of 20 pages agree on the class in 15, and 17 were needed. So there is no share, no verdict and no pull request.** Nothing above this section was changed after the marks were public. `tally.py` was never run on the real marks. The list in [marks.csv](marks.csv) is one reader's opinion and must not be counted.
+
+| 20 gate pages | Same class |
+| --- | ---: |
+| **First reading and second reading (the gate)** | **15** (7.9 by chance), 17 needed |
+| First reading and the other company's model, no vote | 14 |
+| Second reading and the other company's model | 15 |
+| All three | 13 |
+
+All marks side by side: [three-readings.csv](three-readings.csv), the second reader's words: [second-marks.csv](second-marks.csv).
+
+- **One answer came back empty** and was asked for again. It then agreed. Without it the gate stood at 14 of 19 and could not have been passed either way.
+- **"Stands" and "weakened" run into each other.** Two of the five differences. Both pages say yes to the claim by their rule and then name a part that hangs on few trials. The first reading took that as an ordinary limit, both others as a loss. Two of the four gate pages that the first reading put in "stands" are of this kind, and this was the class the verdict hung on.
+- **Is the claim the number or its meaning?** One page gets the published number back exactly and shows that plain rhythm gives it as well. The three readings are "not shown", "weakened" and "contradicted". The rules did not settle which half of a claim counts when a paper states both.
+- **"Contradicted" against "not shown".** One page finds the opposite of the claim, and says itself that this is no finding about natural behaviour yet.
+- **Does it belong here at all?** One page tests a claim about a sound generator, not about animals.
+
+**Not a reason to try again on these pages.** Looked at after the miss: if only "the effect came out" and "it did not" are told apart, the first two readings agree on 18 of 20, and the first and the other model on 17. That split was not planned, so it is an idea for a new study and no result.
+
+**Not done:** the other 17 pages and the 20 near misses were not read a second time, the 60 pages outside the list were not looked at, open pull requests were not listed. How complete the list is stays unknown.
+
+**What would make the question answerable.** A line on each page that runs a published claim again, written by its author: the claim in the paper's own words; whether the *pattern* came out and whether the *reason* did, as two separate answers; the published number and ours; the number of days, animals or groups on both sides; same data or new; who checked it. Or two people who know the field, reading whole pages against the papers and settling every difference by talk. A new study needs new rules fixed on other pages and a gate on pages that nobody has marked yet.

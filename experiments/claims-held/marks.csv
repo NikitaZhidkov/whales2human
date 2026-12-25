@@ -1,0 +1,38 @@
+page,paper,data,class,reason,checked
+theories/current/afternoon-gathering.md,Milligan 2013,new,not shown,few,yes
+theories/current/ape-call-forecast.md,Berthet 2025,stricter,not shown,few,yes
+theories/current/bat-listener-names.md,Prat 2016,new,weakened,other,yes
+theories/current/chorus-dive.md,Sharma 2024,stricter,not shown,few,yes
+theories/current/coarticulation-depth-audit.md,Begus 2026,stricter,not shown,unit,yes
+theories/current/dolphin-buttons.md,King 2021 buttons,stricter,stands,,yes
+theories/current/dolphin-buzz-law.md,Youngblood 2025,stricter,not shown,other,yes
+theories/current/dolphin-pop-tempo.md,Moore 2020,stricter,not shown,chosen,yes
+theories/current/identity-near.md,Hersh 2022,stricter,not shown,few,own
+theories/current/jackdaw-clock.md,Dibnah 2022,stricter,not shown,few,yes
+theories/current/killer-whale-flight.md,Selbmann 2026,stricter,weakened,unit,yes
+theories/current/last-tactic.md,Zaffina 2026,stricter,weakened,shared,yes
+theories/current/line-robbing-spread.md,Schakner 2014,new,weakened,few,yes
+theories/current/longer-faster.md,Bond 2026,new,weakened,elsewhere,own
+theories/current/med-asymmetry.md,Hersh 2026,stricter,not shown,unit,own
+theories/current/neighbour-style.md,Leitao 2025,stricter,not shown,unit,own
+theories/current/ornament-change.md,Sharma 2024,stricter,weakened,shared,yes
+theories/current/reply-gap.md,Cordivari 2026,stricter,stands,,yes
+theories/current/ship-noise-classifier.md,Diamant 2026,stricter,weakened,shared,yes
+theories/current/two-whales.md,Bermant 2019,stricter,stands,,yes
+theories/current/vowel-length.md,Begus 2026,stricter,not shown,shared,yes
+theories/current/whalers.md,Whitehead 2021,stricter,weakened,fault,yes
+theories/current/who-calls.md,King 2021 whistles,stricter,stands,,yes
+theories/failed/after-a-loss.md,Busson 2019,new,not shown,few,yes
+theories/failed/coda-delay.md,Assayag 2026,stricter,not shown,chosen,yes
+theories/failed/dive-in-turns.md,Irvine 2017,stricter,contradicted,shared,own
+theories/failed/generator-rhythm.md,Begus Leban 2026,stricter,not shown,other,none said
+theories/failed/handover-whistle.md,Mustun 2024,stricter,not shown,shared,yes
+theories/failed/humpback-reply.md,Zeh 2024,new,not shown,fault,yes
+theories/failed/kogia-turns.md,Austin 2026,stricter,not shown,fault,own
+theories/failed/leap-follow.md,Wursig and Whitehead 2018,new,not shown,few,yes
+theories/failed/newborn-company.md,Gero 2013,new,not shown,elsewhere,yes
+theories/failed/rubato-overlap.md,Sharma 2024,stricter,not shown,shared,own
+theories/failed/turn-speed.md,Bond 2026,stricter,not shown,shared,own
+theories/failed/twain-matching.md,McCowan 2023,stricter,not shown,few,yes
+theories/failed/whale-accent.md,Bond 2026,stricter,not shown,shared,own
+theories/failed/who-comes-next.md,Mevorach 2025,stricter,weakened,other,yes

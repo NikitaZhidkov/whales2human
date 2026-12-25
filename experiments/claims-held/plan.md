@@ -82,3 +82,9 @@ The pages came from open pull requests #45, #115, #301, #2743, #2754, #2755, #27
 - **First rules, 8 pages, gpt-5.6-luna.** We agreed on in or out in 7, and on the class in 1 of the 2 that I had in. I wrote down that the page must say what the paper found, and that a fragile yes is "weakened".
 - **Second rules, 10 pages (two repeated), gpt-5.6-luna.** In or out: 9. Class: 3 of 5. I put the choice of class into two steps.
 - **These rules, the same 10 pages.** gpt-5.6-luna: in or out 8, class 2 of 5, and on three of the five it had changed its own mark. Fresh Claude sessions, these 10 pages and 5 of the first 8: in or out 15 of 15, class 6 of 6. **I therefore chose the reader that agrees with me**, and say so. Two sessions of one model share habits, and the pages were the ones on which I had shaped the rules. My own pilot marks were made before each answer came, but not committed. All marks: [pilot.csv](pilot.csv).
+
+## Marks made, before the second reader (25 December 2026)
+
+- **First screening.** 429 of the 515 candidates were clearly out by title, question and matched sentences, 86 went on ([list](screen.csv)). Of these I read the log row and about the first 2,500 letters of the page (title, verdict, the claim), not every table below. The plan said "the page", so this is less than promised. The second reader gets whole pages.
+- **37 pages are in**, on 32 papers, 49 are out after reading, each with the condition that failed. My marks are in [marks.csv](marks.csv), made before the second reader started. The 20 gate pages are in [gate-pages.txt](gate-pages.txt).
+- I have therefore seen all classes of my own marks. No share was worked out and `tally.py` was not run.

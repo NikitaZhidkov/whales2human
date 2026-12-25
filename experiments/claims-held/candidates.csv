@@ -1,0 +1,516 @@
+page,nets
+LOG.md row of Source ledger,log
+LOG.md row of T-2696,log
+LOG.md row of [Literature map],log
+LOG.md row of [T-1539 · Codas off Hawaii  2017],log
+LOG.md row of [T-1674 · Null bench],log
+LOG.md row of [T-1859 · Ledger audit table-continuity check],log
+LOG.md row of [T-201 follow-up],log
+LOG.md row of [T-2664 Outside re-analyses],log
+LOG.md row of [T-93] W01 ceiling and DominicaCodas data quality,log
+LOG.md row of [W01 replay],log
+discoveries/closing-ceiling.md,page
+discoveries/closing-retagged.md,log
+discoveries/closing.md,log
+discoveries/fourth-click-birth-context.md,page
+discoveries/fourth-click-birth-robust.md,page
+discoveries/fourth-click-dominica.md,log
+discoveries/fourth-click-idcall.md,log
+discoveries/fourth-click-may20.md,page
+discoveries/fourth-click-tail-transfer.md,log
+discoveries/fourth-click.md,page
+discoveries/galapagos-cross-era.md,page
+discoveries/other-whales.md,log page
+discoveries/published.md,log page
+discoveries/shared-course-hatteras.md,page
+discoveries/shared-course-leverage.md,page
+discoveries/side-by-side.md,log page
+discoveries/slow-click-listeners.md,log page
+experiments/accent/README.md,experiment
+experiments/aeon-season/README.md,experiment
+experiments/ais-minute-audit/README.md,experiment
+experiments/all-repairs/README.md,experiment
+experiments/buzz-copy-continuation/README.md,experiment
+experiments/buzz-gap/README.md,experiment
+experiments/buzz-lag-coverage/README.md,experiment
+experiments/buzz-sham-coverage/README.md,experiment
+experiments/buzz-speed-change/README.md,experiment
+experiments/by-conversation/README.md,experiment
+experiments/claims-multiplicity/README.md,log
+experiments/click-gaps/README.md,log
+experiments/compass-audit/README.md,log
+experiments/cutoff-audit/README.md,experiment
+experiments/descent-beat/README.md,experiment
+experiments/extra-click/README.md,experiment
+experiments/fault-audit/README.md,log
+experiments/floating-audit/README.md,experiment log
+experiments/forage-start/README.md,experiment
+experiments/frame-qc/README.md,experiment
+experiments/from-words/README.md,log
+experiments/galapagos-edge-labels/README.md,experiment
+experiments/gap-order/README.md,experiment
+experiments/gulf-visits/README.md,experiment
+experiments/lead-order/README.md,experiment
+experiments/linked-answers/README.md,experiment
+experiments/magnetic/README.md,experiment
+experiments/margin-count/README.md,experiment
+experiments/mirror-angle/README.md,experiment
+experiments/number-scope/README.md,experiment
+experiments/off-whale-audit/README.md,log
+experiments/offset-effort/README.md,experiment
+experiments/opening-effort/README.md,experiment
+experiments/pair241/README.md,experiment
+experiments/paired-id-shape/README.md,experiment
+experiments/paired-records/README.md,experiment
+experiments/posture-audit/README.md,experiment log
+experiments/prefix-overlap/README.md,experiment
+experiments/pressure-faults/README.md,experiment
+experiments/remote-reply-blind/README.md,experiment
+experiments/risk-availability/README.md,experiment
+experiments/seed-audit/README.md,experiment
+experiments/source-quotes/README.md,log
+experiments/spectral-reply/README.md,experiment
+experiments/spectral-self-timing/README.md,experiment
+experiments/stroke-spread/README.md,experiment
+experiments/swss-ship-positions/README.md,log
+experiments/whole-turns/README.md,experiment
+theories/current/adeon-onsets.md,page
+theories/current/adeon-timescale-decay.md,log
+theories/current/adult-coda-approach.md,page
+theories/current/after-overlap.md,page
+theories/current/afternoon-gathering.md,log
+theories/current/age-direction.md,page
+theories/current/ape-call-forecast.md,page
+theories/current/array-identity.md,log page
+theories/current/asleep.md,page
+theories/current/azores-beat.md,page
+theories/current/bat-listener-names.md,log page
+theories/current/birth-layers.md,page
+theories/current/birth-listeners.md,page
+theories/current/boing-answer.md,page
+theories/current/borrowed-rhythm.md,page
+theories/current/bridgesound.md,page
+theories/current/bryde-wait.md,page
+theories/current/buzz-bin.md,page
+theories/current/buzz-placement.md,page
+theories/current/buzz-start-credit.md,page
+theories/current/buzz-within.md,page
+theories/current/calf-stay.md,page
+theories/current/california-codas.md,log
+theories/current/caribbean-orders.md,page
+theories/current/catch-up.md,page
+theories/current/chorus-dive.md,log page
+theories/current/closing-support.md,page
+theories/current/coarticulation-depth-audit.md,page
+theories/current/coda-1120.md,page
+theories/current/coda-1143.md,page
+theories/current/coda-1196.md,page
+theories/current/coda-1261.md,page
+theories/current/coda-clock.md,page
+theories/current/coda-order-reversibility.md,log page
+theories/current/cold-head.md,page
+theories/current/companion-links.md,page
+theories/current/contact-calls.md,page
+theories/current/content-match.md,page
+theories/current/course-again.md,page
+theories/current/dclde15-pace-coupling.md,log
+theories/current/dialogue-return.md,page
+theories/current/dive-depth.md,page
+theories/current/dive-lead.md,page
+theories/current/dive-order.md,log page
+theories/current/dive-windows.md,page
+theories/current/diver-yardstick.md,page
+theories/current/divergent-clock.md,page
+theories/current/dolphin-buttons.md,log page
+theories/current/dolphin-buzz-law.md,log page
+theories/current/dolphin-pop-tempo.md,log page
+theories/current/donorpairs.md,page
+theories/current/encounter-gap.md,page
+theories/current/ending-without-listener.md,page
+theories/current/entry-phase.md,page
+theories/current/exchange-state.md,log page
+theories/current/extra-click.md,page
+theories/current/far-drift.md,page
+theories/current/first-mark-history.md,page
+theories/current/fixed-beat.md,page
+theories/current/floor-dip.md,page
+theories/current/follower-age.md,page
+theories/current/four-gap-order.md,page
+theories/current/fourth-remote.md,page
+theories/current/gap-budget.md,page
+theories/current/glider.md,page
+theories/current/guadeloupe.md,page
+theories/current/gulf-clocks.md,page
+theories/current/hawaii-pace.md,page
+theories/current/hidden-time.md,page
+theories/current/hush-then-call.md,page
+theories/current/id-clip-index-control.md,log
+theories/current/identity-near.md,log page
+theories/current/independent-recording-leads.md,log page
+theories/current/injected-response.md,log
+theories/current/jackdaw-clock.md,log page
+theories/current/joining-when-busy.md,log page
+theories/current/joint-switch.md,page
+theories/current/killer-whale-flight.md,log page
+theories/current/known-callers.md,page
+theories/current/last-tactic.md,log page
+theories/current/lead-placebo.md,log
+theories/current/left-roll.md,page
+theories/current/line-robbing-spread.md,log page
+theories/current/listener-map.md,page
+theories/current/longer-faster-caribbean.md,page
+theories/current/longer-faster.md,log page
+theories/current/lost-and-found.md,page
+theories/current/lunge-step.md,page
+theories/current/lunge-together.md,page
+theories/current/matched-join-witness.md,page
+theories/current/mauritius-optical-coverage.md,page
+theories/current/may-arrival-order.md,page
+theories/current/may-five.md,page
+theories/current/may-join.md,log page
+theories/current/may-own-cycle.md,log
+theories/current/may-wearer-join.md,log
+theories/current/med-asymmetry.md,log page
+theories/current/midpoint.md,page
+theories/current/minimal-vowels.md,page
+theories/current/missing-codas.md,log page
+theories/current/motion-transfer-test.md,page
+theories/current/near-strangers.md,page
+theories/current/neighbour-style.md,log page
+theories/current/newcomer.md,log page
+theories/current/next-approach.md,page
+theories/current/next-buzz.md,log page
+theories/current/next-rhythm-selection.md,page
+theories/current/number-two.md,page
+theories/current/older-templates.md,page
+theories/current/one-click-edit.md,page
+theories/current/one-whale-ranges.md,page
+theories/current/onset-direction.md,page
+theories/current/opening-effort.md,page
+theories/current/opening-pulse-pair.md,page
+theories/current/orca-right.md,page
+theories/current/orca-side.md,page
+theories/current/ornament-change.md,log page
+theories/current/other-shortage.md,page
+theories/current/overlap-repeat.md,page
+theories/current/own-cycle-2018-robust.md,page
+theories/current/own-cycle-2018.md,log
+theories/current/own-cycle-recount.md,log page
+theories/current/pair-span.md,page
+theories/current/paired-records.md,page
+theories/current/paired-snr.md,page
+theories/current/passing-strangers.md,page
+theories/current/pause-across-tags.md,page
+theories/current/phasehunter-coda-benchmark.md,log page
+theories/current/photo-pair-swap.md,page
+theories/current/pivot-stress.md,page
+theories/current/prefix-order.md,page
+theories/current/prefix-tracks.md,page
+theories/current/pressure-time.md,log page
+theories/current/prolong.md,log page
+theories/current/pulse-portability.md,log
+theories/current/pulse-rivals.md,page
+theories/current/quick-call-at-surface.md,log page
+theories/current/recipient-contrast.md,page
+theories/current/recipient-sex.md,page
+theories/current/remote-join.md,log page
+theories/current/remote-shortage.md,log
+theories/current/reply-gap.md,log page
+theories/current/reply-source.md,page
+theories/current/rhythm-evidence.md,page
+theories/current/right-whale-control.md,page
+theories/current/role-arrival.md,page
+theories/current/role-free.md,page
+theories/current/role-from-voice.md,page
+theories/current/role-history.md,page
+theories/current/role-recovery.md,page
+theories/current/s09-wideband-hear.md,page
+theories/current/scan-step.md,page
+theories/current/search-pitch.md,page
+theories/current/shallow-search.md,page
+theories/current/shared-layer.md,page
+theories/current/shared-rhythm.md,page
+theories/current/shared-turn.md,page
+theories/current/ship-noise-classifier.md,log page
+theories/current/sign-ceiling.md,page
+theories/current/slow-click-answers.md,page
+theories/current/slow-groups.md,page
+theories/current/sonar-restart.md,page
+theories/current/sparring-clock.md,page
+theories/current/stay-resolution.md,page
+theories/current/stereo-bands.md,page
+theories/current/stereo-caller-label.md,log page
+theories/current/stroke-high.md,page
+theories/current/switch-flag.md,page
+theories/current/tempo-following.md,page
+theories/current/tempo-pause.md,page
+theories/current/tempo-roles.md,page
+theories/current/terminal-censoring.md,page
+theories/current/terminal-ornament.md,page
+theories/current/third-contour.md,page
+theories/current/three-role-order.md,page
+theories/current/tide-depth.md,page
+theories/current/turn-forecast.md,page
+theories/current/twin-start.md,page
+theories/current/two-tag-labels.md,log page
+theories/current/two-tag-order.md,page
+theories/current/two-tags-one-lag.md,page
+theories/current/two-whales.md,log page
+theories/current/unit-drift.md,page
+theories/current/unit-pairs.md,page
+theories/current/vertical-retrace.md,page
+theories/current/vocal-preferences.md,page
+theories/current/vowel-length.md,log page
+theories/current/w01-previous-template.md,page
+theories/current/w01-rhythm-template.md,page
+theories/current/warning-deadlines.md,page
+theories/current/watkins-reunion.md,page
+theories/current/wearer-join-interval.md,page
+theories/current/weber-mediterranean.md,page
+theories/current/whalers.md,log page
+theories/current/when-known.md,page
+theories/current/which-gap.md,page
+theories/current/who-calls.md,page
+theories/failed/acoustic-compass.md,page
+theories/failed/activity-switch.md,page
+theories/failed/adeon-company-straightness.md,log
+theories/failed/after-a-loss.md,log
+theories/failed/alert-limits.md,page
+theories/failed/array-chord.md,page
+theories/failed/ashore-together.md,page
+theories/failed/atwood-cadence.md,page
+theories/failed/audio-caller-check.md,page
+theories/failed/azores-buzz-order.md,page
+theories/failed/bend-minute.md,page
+theories/failed/bit-rate.md,page
+theories/failed/bombyx.md,page
+theories/failed/buoy-pulses.md,page
+theories/failed/burst-end-calibration.md,page
+theories/failed/burst-timing.md,log
+theories/failed/buzz-after-gap.md,page
+theories/failed/buzz-arrival.md,page
+theories/failed/buzz-coherent-shifts.md,page
+theories/failed/buzz-grid.md,page
+theories/failed/buzz-issue-gates.md,page
+theories/failed/buzz-layer-depth.md,page
+theories/failed/buzz-maneuver.md,log page
+theories/failed/buzz-next-move.md,page
+theories/failed/buzz-turnback.md,page
+theories/failed/calf-bank.md,page
+theories/failed/calf-sonar.md,page
+theories/failed/california-rate-coupling.md,page
+theories/failed/caller-ascent.md,page
+theories/failed/caller-variability.md,page
+theories/failed/calls-after-leaving.md,page
+theories/failed/change-following.md,page
+theories/failed/choice-of-ending.md,page
+theories/failed/clan-shared-ending.md,log page
+theories/failed/click-edge.md,page
+theories/failed/click-horizon.md,page
+theories/failed/click-motion.md,page
+theories/failed/click-permutation.md,page
+theories/failed/click-separation.md,page
+theories/failed/closing-clock.md,page
+theories/failed/coda-1126.md,page
+theories/failed/coda-1149.md,page
+theories/failed/coda-1169.md,page
+theories/failed/coda-1198.md,page
+theories/failed/coda-1393.md,page
+theories/failed/coda-1490.md,log page
+theories/failed/coda-1491.md,page
+theories/failed/coda-1579.md,page
+theories/failed/coda-contour-may-transfer.md,log
+theories/failed/coda-delay.md,log page
+theories/failed/coda-then-hunt.md,page
+theories/failed/companion-gain.md,page
+theories/failed/companion-wait.md,page
+theories/failed/content-loss.md,page
+theories/failed/content-test-prevalence.md,page
+theories/failed/content-test.md,page
+theories/failed/continuous-pos-control.md,log
+theories/failed/count-dispersion.md,page
+theories/failed/course-bookmark.md,page
+theories/failed/crossings.md,page
+theories/failed/cumulative-turn.md,page
+theories/failed/day-talk.md,page
+theories/failed/deep-phase-compensation.md,page
+theories/failed/delaware-braking.md,page
+theories/failed/delayed-motion.md,page
+theories/failed/depth-by-month.md,log
+theories/failed/depth-peer.md,page
+theories/failed/descent-asymmetry.md,page
+theories/failed/descent-command.md,page
+theories/failed/dialect-clock.md,page
+theories/failed/dialogue-unit.md,page
+theories/failed/distant-groups.md,page
+theories/failed/dive-in-turns.md,log
+theories/failed/dive-map.md,page
+theories/failed/donor-switch.md,page
+theories/failed/duration-shape.md,page
+theories/failed/earlier-end.md,page
+theories/failed/early-arrival.md,page
+theories/failed/echo-range-click-pace.md,page
+theories/failed/ending-following.md,page
+theories/failed/extra-peaks.md,page
+theories/failed/feeding-start-alignment.md,page
+theories/failed/file-vote.md,page
+theories/failed/focal-band.md,page
+theories/failed/follow-gap.md,page
+theories/failed/fourth-pulse-screen.md,page
+theories/failed/fractional-crops.md,page
+theories/failed/galapagos-archive-rhythm.md,log
+theories/failed/galapagos-sst.md,page
+theories/failed/generator-rhythm.md,log page
+theories/failed/goat-calls.md,page
+theories/failed/gulf-ascent.md,page
+theories/failed/gulf-bend.md,page
+theories/failed/gulf-calendar.md,page
+theories/failed/gulf-click-clock.md,page
+theories/failed/gulf-males.md,page
+theories/failed/gulf-tag-depth-clock.md,page
+theories/failed/gulf-turn.md,page
+theories/failed/gulf-wear-limits.md,page
+theories/failed/handover-whistle.md,log page
+theories/failed/hawaii-error-mode.md,page
+theories/failed/hawaii-within-group-join.md,log page
+theories/failed/heard-codas-next-move.md,page
+theories/failed/hidden-opening-pairs.md,page
+theories/failed/humpback-reply.md,log page
+theories/failed/id-offerage.md,page
+theories/failed/identified-floor.md,page
+theories/failed/identity-reply.md,page
+theories/failed/irish-pass.md,page
+theories/failed/join-opening-match.md,log page
+theories/failed/join-pulse.md,page
+theories/failed/kaikoura-tracks.md,page
+theories/failed/killer-whale-visits.md,log
+theories/failed/kogia-turns.md,log page
+theories/failed/last-buzz.md,log
+theories/failed/last-minute-new-pair.md,page
+theories/failed/last-round.md,log page
+theories/failed/layer-landing.md,page
+theories/failed/leap-follow.md,page
+theories/failed/level-pitch.md,page
+theories/failed/listener-choice.md,page
+theories/failed/listener-follow.md,page
+theories/failed/lone-arrival.md,page
+theories/failed/magnetic.md,page
+theories/failed/mark-quality.md,page
+theories/failed/mark-walk.md,page
+theories/failed/martinique.md,page
+theories/failed/matched-wearer.md,page
+theories/failed/mbarc-flip-array.md,page
+theories/failed/measured-companion.md,page
+theories/failed/motion-links.md,page
+theories/failed/motion-replay.md,page
+theories/failed/newborn-company.md,log page
+theories/failed/newborn-contact.md,page
+theories/failed/next-click-mark.md,page
+theories/failed/noise-carry.md,page
+theories/failed/noise-gaps.md,page
+theories/failed/norway-bout-sync.md,page
+theories/failed/norway-click-beat.md,log page
+theories/failed/norway-pair-separation.md,page
+theories/failed/obs403.md,page
+theories/failed/off-beat-audit.md,page
+theories/failed/omnibus-voices.md,page
+theories/failed/opening-memory.md,page
+theories/failed/orca-overlap.md,log page
+theories/failed/overhang.md,page
+theories/failed/own-echo.md,page
+theories/failed/pacific-day-social-context.md,page
+theories/failed/paired-descent-pace.md,page
+theories/failed/paired-response.md,page
+theories/failed/paired-span.md,page
+theories/failed/paired-swing.md,page
+theories/failed/partner-bearing.md,page
+theories/failed/partner-silence.md,page
+theories/failed/path-buzz.md,page
+theories/failed/phase-geometry.md,page
+theories/failed/phase-response.md,page
+theories/failed/photo-names.md,page
+theories/failed/pitch-labels.md,page
+theories/failed/pitch-phase.md,page
+theories/failed/pre-entry-cues.md,page
+theories/failed/prefix-opportunity-calibration.md,page
+theories/failed/pressure-bend.md,page
+theories/failed/pressure-decimals.md,page
+theories/failed/pulse-confirmation.md,page
+theories/failed/pulse-origin.md,page
+theories/failed/pulse-risk.md,page
+theories/failed/quake-silence.md,page
+theories/failed/quarter-step.md,page
+theories/failed/rank-elsewhere.md,log
+theories/failed/rank-spacing.md,page
+theories/failed/ratios.md,page
+theories/failed/receiver-bound.md,page
+theories/failed/recent-starts.md,page
+theories/failed/recipient-pitch.md,page
+theories/failed/recipient-turn.md,log page
+theories/failed/reciprocal-clocks.md,page
+theories/failed/regular-time.md,page
+theories/failed/regularity-following.md,page
+theories/failed/repeat-emphasis.md,page
+theories/failed/reply-gap-marks.md,page
+theories/failed/reply-shortening.md,page
+theories/failed/rest-compass.md,page
+theories/failed/return-deadline.md,page
+theories/failed/role-one.md,page
+theories/failed/roll-and-rhythm.md,page
+theories/failed/route-vote.md,page
+theories/failed/rubato-consistency.md,page
+theories/failed/rubato-following.md,log
+theories/failed/rubato-overlap.md,page
+theories/failed/s02-date-resolution.md,log
+theories/failed/s09-arrival-order.md,log
+theories/failed/s744a-search-to-buzz-transfer.md,log
+theories/failed/search-travel.md,page
+theories/failed/seven-ending.md,page
+theories/failed/seven-repetition.md,page
+theories/failed/shared-effort.md,page
+theories/failed/shared-foraging.md,page
+theories/failed/shared-span.md,page
+theories/failed/ship-followers.md,page
+theories/failed/size-pace.md,page
+theories/failed/sound-at-the-tag.md,page
+theories/failed/spanish-bearing.md,page
+theories/failed/spectral-mirror.md,log
+theories/failed/stage-lull.md,page
+theories/failed/stale-delay.md,page
+theories/failed/stroke-replay.md,page
+theories/failed/stroke-spread.md,page
+theories/failed/stroke-transfer.md,page
+theories/failed/sustained-lead.md,page
+theories/failed/sweep-lag.md,page
+theories/failed/tag-order.md,page
+theories/failed/tempo-before-onset.md,page
+theories/failed/tempo-forecast.md,page
+theories/failed/tempo-repeats.md,page
+theories/failed/tempo-window.md,page
+theories/failed/third-click.md,page
+theories/failed/third-hydrophone.md,page
+theories/failed/third-pull.md,page
+theories/failed/three-click-pitch.md,log page
+theories/failed/ticks.md,page
+theories/failed/tide-carries-whales.md,page
+theories/failed/timing-links.md,page
+theories/failed/transit-click-pace-replication.md,log page
+theories/failed/triad-buzz-choice.md,page
+theories/failed/trio-replies.md,page
+theories/failed/turn-speed.md,log page
+theories/failed/twain-matching.md,log page
+theories/failed/type-change-turn.md,page
+theories/failed/type-switch.md,page
+theories/failed/unit-arrival.md,page
+theories/failed/unit-date-transfer.md,page
+theories/failed/upper-smooth.md,page
+theories/failed/vertical-order.md,page
+theories/failed/voice-quorum.md,page
+theories/failed/w01-count-clock.md,page
+theories/failed/w02-conditional-survival.md,page
+theories/failed/wearer-physics.md,page
+theories/failed/whale-accent.md,log page
+theories/failed/who-adjusts.md,page
+theories/failed/who-comes-next.md,log page
+theories/failed/wilkinson-pairs.md,page
+theories/failed/within-station-depth.md,page
